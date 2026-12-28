@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024">
+<defs><g id="monogramma" fill="none" stroke="#262022" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width="1.25">
+  <path d="M17 15c-10-1-12-5-9-8 2-2 5-1 6 1-3-7 5-9 7-3 2-4 8-2 7 2 6-1 8 4 2 7l-6 2m-5-1q0-12 5-6l-3 4m15-3q10-2 7-6m-9 9q8-1 11-6M12 19q13 6 24 0"/>
+ </g>
+ <g stroke-width="2.55">
+  <path d="M10 19l11 15 13-16m-13 16v22m-6 2h13m-21-41h10m14 0h8"/>
+  <path d="M43 32c-2-10-18-10-19 0-1 5 5 7 11 10 8 4 7 11 2 14-7 4-14 3-17-2"/>
+  <path d="M20 46l23-1-22 26 26-1m-28-22 3-4m22 27 4-4"/>
+ </g>
+ <path stroke-width="1.3" d="M42 53c13 10-1 25-16 21C9 70 9 59 14 56c7-5 12 4 8 9m18-47c6-7 8-3 7 1m-5 47c15 7 8 10 6 9"/>
+</g></defs>
+<use xlink:href="#monogramma" transform="matrix(.35 -.07 .049 .38 586 875)" opacity=".85"/>
+</svg>

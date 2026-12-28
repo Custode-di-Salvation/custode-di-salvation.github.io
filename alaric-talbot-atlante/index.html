@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#181715">
+<title>Ric · Atlante dei segni</title>
+<link rel="icon" href="assets/monogramma.svg" type="image/svg+xml">
+<link rel="stylesheet" href="atlante.css?v=ric-segni-verticali">
+<script src="atlante.js?v=ric-segni-verticali" defer></script>
+</head>
+<body>
+<header class="mast"><div class="brand"><a href="./" aria-label="Atlante di Ric, pagina iniziale">Ric<span>.</span></a><div class="identity"><h1>Alaric Hugh Talbot</h1><p>Atlante dei segni</p></div></div><nav id="filters" aria-label="Filtra per categoria"></nav><button id="index" class="pill" type="button">Indice</button></header>
+<main><span class="atlas-stats"><b>190</b> cm · circa <b>85</b> kg</span>
+<section class="stage" id="stage" aria-label="Figura interattiva di Alaric">
+ <div class="bodyframe" id="bodyframe" tabindex="0" aria-label="Figura, usa le frecce o scorri lateralmente per ruotare">
+  <svg id="figure" viewBox="105 0 340 887" role="img" aria-label="Alaric · vista frontale"><image id="sheet" href="assets/ric-turn.png?v=2" width="1774" height="887"></image></svg>
+ </div>
+ <svg id="leaders" aria-hidden="true"><g id="lines"></g><g id="dots"></g></svg><div id="pins"></div>
+ <span id="empty" hidden>Nessun segno in questa vista.</span>
+</section>
+</main>
+<footer><span class="edition">Repertorio visivo</span>
+ <div class="turns"><button type="button" class="round" id="prev" aria-label="Vista precedente">‹</button><div class="view-label"><select id="views" aria-label="Inquadratura"></select><small id="viewcount"></small></div><button type="button" class="round" id="next" aria-label="Vista successiva">›</button></div>
+ <div class="tools"><button type="button" class="pill" id="toggle" aria-pressed="false">Nascondi punti</button></div>
+</footer>
+<dialog id="dialog" aria-labelledby="modal-title"><div class="modalbar"><span id="modal-kicker"></span><button id="close" class="round" type="button" aria-label="Chiudi">×</button></div><div id="modal-content"></div></dialog>
+</body></html>

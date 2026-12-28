@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024">
+  <defs>
+    <g id="corolla" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="2.2" d="M0 0C-17-10-37-15-39-29S-24-48-15-40C-9-56 4-54 9-45S14-21 0 0ZM0 0C13-13 13-38 28-42S52-29 44-16C56-11 50 2 41 6S17 8 0 0ZM0 0C19 1 36 4 41 19S37 39 25 36C21 47 7 47 1 33S-4 14 0 0ZM0 0C1 15-1 35-12 42S-27 38-28 32C-41 37-48 24-41 13S-17-2 0 0ZM0 0C-13 4-32 10-45 3S-54-16-44-21C-46-32-37-33-29-28S-13-10 0 0Z"/>
+      <path stroke-width=".92" opacity=".8" d="M-1 0Q-2-26-17-36M0 0Q1-24 5-39M1-1Q22-17 32-32M1-1Q22-6 39-12M1 1Q20 11 31 24M1 2Q10 19 13 34M-1 2Q-8 20-20 32M-1 1Q-15 10-33 20M-2-1Q-19-9-35-9M-2 0Q-16-4-39-2"/>
+      <path stroke-width="2.4" d="M0 0Q18-8 24-22"/>
+      <path stroke-width="2.8" d="M22-24h.5m4-1h.5m-2 4h.5"/>
+    </g>
+    <g id="leaf" stroke="#302a29" stroke-width="1.3">
+      <path fill="#342e2d" fill-opacity=".29" d="M0 0Q12-15 28-15Q22-5 0 0Z"/>
+      <path fill="none" d="M0 0Q13-4 27-14"/>
+    </g>
+    <g id="flowerwork">
+      <g fill="none" stroke="#382a28" stroke-width="1.25" opacity=".82">
+        <path d="M31 6Q66 0 79 25M18 45Q6 63 17 95T22 135Q27 154 51 174M68 61Q86 68 87 87M43 149Q47 165 38 181"/>
+      </g>
+      <use xlink:href="#leaf" transform="translate(22 17) rotate(-17) scale(1.05)"/>
+      <use xlink:href="#leaf" transform="translate(43 15) rotate(34) scale(1.27)"/>
+      <use xlink:href="#leaf" transform="translate(54 17) rotate(42) scale(1.05)"/>
+      <use xlink:href="#leaf" transform="translate(39 164) rotate(60) scale(.99)"/>
+      <use xlink:href="#leaf" transform="translate(36 164) rotate(161) scale(.91)"/>
+      <use xlink:href="#corolla" color="#9b3530" transform="translate(42 46) rotate(-12) scale(.76)" opacity=".94"/>
+      <use xlink:href="#corolla" color="#392f2c" transform="translate(23 87) rotate(7) scale(.31)"/>
+      <use xlink:href="#corolla" color="#392f2c" transform="translate(60 94) rotate(22) scale(.43)"/>
+      <use xlink:href="#corolla" color="#91312c" transform="translate(27 116) rotate(-15) scale(.41)"/>
+      <use xlink:href="#corolla" color="#3c302c" transform="translate(44 145) rotate(11) scale(.48)"/>
+    </g>
+    <mask id="keep-zayn" maskUnits="userSpaceOnUse" x="1230" y="185" width="130" height="210">
+      <rect x="1230" y="185" width="130" height="210" fill="white"/>
+      <ellipse cx="1285" cy="315" rx="14" ry="9" fill="black"/>
+    </mask>
+  </defs>
+  <use xlink:href="#flowerwork" transform="matrix(.51 -.02 -.105 .73 133 206)" opacity=".83"/>
+  <g mask="url(#keep-zayn)">
+    <use xlink:href="#flowerwork" transform="matrix(.68 -.055 .071 .79 1255 202)" opacity=".91"/>
+  </g>
+</svg>

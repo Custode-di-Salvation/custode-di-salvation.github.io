@@ -1,0 +1,42 @@
+/* After Hours: shared type, palette and decorative mark. */
+@font-face{font-family:Yaz Display;src:url("after-display.woff") format("woff");font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:Yaz Sans;src:url("after-sans.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Yaz Mono;src:url("after-mono.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Yaz Script;src:url("after-script.woff") format("woff");font-weight:400;font-display:swap}
+:root{color-scheme:dark;--after-bg:#17191B;--after-petrol:#0C1719;--after-panel:#111F21;--after-ivory:#E8DDCB;--after-pink:#D84B7C;--after-gold:#C6A777;--after-aqua:#80AAAA;--after-dim:#ADBCB8;--after-line:#344749;--after-muted:#293A3C;--after-display:"Yaz Display","Arial Narrow",sans-serif;--after-sans:"Yaz Sans",system-ui,sans-serif;--after-mono:"Yaz Mono",ui-monospace,monospace}
+.yaz-mast{position:relative;background:linear-gradient(108deg,#0C1719,#101e20);box-shadow:inset 0 0 0 1px #34474942}
+.yaz-mast:after{content:"";position:absolute;inset:auto auto 0 clamp(12px,2.4vw,36px);width:clamp(72px,17vw,265px);height:1px;background:linear-gradient(90deg,var(--after-pink),#D84B7C14);pointer-events:none}
+.yaz-mast .yaz-label{color:var(--after-ivory);font-family:var(--after-display);font-weight:700;font-style:italic;letter-spacing:.025em;white-space:nowrap;text-transform:uppercase;line-height:1}
+.yaz-mast .yaz-wordmark{font-family:"Yaz Script",cursive;font-weight:400;font-style:normal;letter-spacing:-.06em;color:var(--after-pink)}
+.yaz-sigil{display:inline-block;width:36px;height:36px;flex:none;vertical-align:middle;background:url("after-sigil.svg") center/contain no-repeat;pointer-events:none}
+@media(max-width:540px){.yaz-sigil{display:none}}
+/* Wardrobe-only paint and typography. Keep figure, rails and controls in place. */
+:root{--base:var(--after-bg);--panel:var(--after-panel);--ink:var(--after-ivory);--dim:var(--after-dim);--ice:var(--after-aqua);--line:var(--after-line);--muted-line:var(--after-muted)}
+body{font-family:var(--after-sans)}
+.mast{border-color:var(--after-line)}
+.mast .brand,.mast .brand span{color:var(--after-pink)}
+.mast .identity{font-family:var(--after-mono);font-size:10px;gap:2px;color:var(--after-aqua)}
+.mast .identity .yaz-label{font-size:clamp(20px,2.25vw,30px)}
+.intro h1,dialog h2{color:var(--after-ivory);font-family:var(--after-display);font-weight:700;font-style:italic;letter-spacing:.015em}
+.intro h1{text-transform:uppercase;text-shadow:1.5px 1.5px #C6A77724}
+.eyebrow,.rail:before,.switch button,.mast .pill{font-family:var(--after-mono)}
+.rail:before,.styling h2,.model{color:var(--after-gold)}
+.board{border-color:var(--after-line);border-radius:3px;background:radial-gradient(ellipse at 50% 46%,#233032,#101B1D 64%,#0C1719);box-shadow:inset 0 0 0 3px #3447492B}
+.styling{background:var(--after-petrol);border-color:var(--after-line);border-radius:3px}
+.styling-control,.atlas-link{border-radius:2px}
+.styling-control:hover,.atlas-link:hover{background:#1B292B}
+.switch,.switch button,.pill{border-radius:3px}
+.switch{background:var(--after-petrol)}
+.switch button[aria-pressed=true]{background:#321C27;color:var(--after-ivory);box-shadow:inset 0 0 0 1px #D84B7CB5}
+.rail .pin{font-family:var(--after-sans)}
+.pin .thumb{border-color:#80AAAAA0;box-shadow:0 0 0 2px var(--after-petrol)}
+.pin:is(:hover,:focus-visible) .thumb{border-color:var(--after-pink);box-shadow:0 0 0 2px #D84B7C30}
+.leaders .trace.on{stroke:var(--after-aqua)}
+.leaders .point.on{fill:var(--after-pink)}
+dialog{background:var(--after-petrol);border-radius:5px}
+.product{background:#172528}
+.styling-pics svg,.product{border-color:var(--after-line)}
+@media(max-width:475px){.switch button{font-family:var(--after-sans)}.mast .identity{letter-spacing:.02em}}
+
+/* Compact vertical rhythm for the look archive only. */
+#detail .archive-link{padding-block:4px}

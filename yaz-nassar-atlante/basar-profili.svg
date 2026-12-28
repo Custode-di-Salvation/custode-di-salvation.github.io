@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <defs>
+    <!-- Il punto centrale è l'origine del ventaglio. -->
+    <g id="basar" fill="#21191b" fill-opacity=".85" stroke="#181419" stroke-width="4" stroke-linejoin="round">
+      <circle r="9"/>
+      <path d="M2-21Q-9-47 10-81Q15-46 2-21Z M-1 22Q-14 54-3 80Q9 51-1 22Z
+        M23-33Q30-130 119-205Q99-101 23-33Z M105-92Q128-144 176-163Q163-119 105-92Z
+        M34-20Q113-82 229-89Q132-18 34-20Z M25-1Q56-15 86 0Q49 12 25-1Z
+        M127 0Q179-23 224 1Q171 23 127 0Z M33 20Q136 21 213 87Q105 76 33 20Z
+        M89 88Q131 111 142 148Q99 132 89 88Z M19 30Q87 98 93 194Q22 130 19 30Z"/>
+      <path d="M42-40L73-66M42 43L68 62" fill="none"/>
+      <g stroke="none" fill-opacity=".98">
+        <circle cx="126" cy="-219" r="6"/><circle cx="186" cy="-175" r="5"/><circle cx="197" cy="-189" r="5"/>
+        <circle cx="244" cy="-95" r="6"/><circle cx="248" cy="0" r="5"/><circle cx="266" cy="0" r="5"/>
+        <circle cx="226" cy="92" r="6"/><circle cx="153" cy="159" r="5"/><circle cx="164" cy="172" r="5"/><circle cx="99" cy="209" r="6"/>
+      </g>
+    </g>
+  </defs>
+  <use xlink:href="#basar" transform="translate(589 108) scale(-.043 .043)"/>
+  <use xlink:href="#basar" transform="translate(1301 108) scale(.043 .043)"/>
+</svg>
