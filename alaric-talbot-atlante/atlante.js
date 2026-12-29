@@ -21,11 +21,14 @@ const data=[
 ['tempia','Tempia sinistra','Cicatrici','Weobley · aprile 2025','Cicatrice quasi orizzontale, lunga circa 2 cm e ancora appena rosata. Risale a un urto contro lo spigolo di un mobile nella biblioteca di Weobley.',[371,957,351,208],{0:[308,87,91,0],1:[645,97,48,-34]}],
 ['labbro','Labbro inferiore','Cicatrici','Tur Abdin · settembre 2025','Piccola linea, distinguibile soprattutto da vicino, da una lacerazione del labbro durante una caduta.',[727,957,353,208],{0:[273,133,-54,42],1:[613,130,-45,15],3:[1537,129,50,24]}],
 ['nocche','Nocche','Cicatrici','Entrambe le mani','Microcicatrici e callosità, più evidenti sulle nocche di indice e medio. Sono legate agli allenamenti e agli scontri.',[7,1221,535,186],{0:[151,479,-25,19],1:[627,500,-46,17],2:[970,460,-27,20],3:[1525,493,41,51]}],
-['palmo-sinistro','Abrasioni da corda','Cicatrici','Palmo sinistro · pozzo archeologico','Due tracce sottili, lasciate da una corda scorsa nel palmo. Le callosità da arrampicata interessano entrambe le mani.',[552,1221,527,186],{1:[632,487,76,15]}]
+['palmo-sinistro','Abrasioni da corda','Cicatrici','Palmo sinistro · pozzo archeologico','Due tracce sottili, lasciate da una corda scorsa nel palmo. Le callosità da arrampicata interessano entrambe le mani.',[552,1221,527,186],{1:[632,487,76,15]}],
+['mandibola','Sotto la mandibola','Cicatrici','Collo, lato sinistro · Herefordshire, ottobre 2026','Linea sottile e netta di circa 3,5 cm sotto l’angolo della mandibola, ancora leggermente rosata. Lasciata da una lama durante un interrogatorio in un’officina abbandonata.',null,{0:[293,152,65,36],1:[652,146,48,22]}],
+['cuoio-capelluto','Attaccatura temporale','Cicatrici','Tempia sinistra · Herefordshire, ottobre 2026','Piccola cicatrice irregolare di circa 1,5 cm lungo l’attaccatura dei capelli sopra la tempia, appena rosata e parzialmente nascosta dai capelli.',null,{0:[304,67,86,-24],1:[641,76,46,-22]}],
+['polsi','Tagli ai polsi','Cicatrici','Polsi · Herefordshire, ottobre 2026','Piccoli tagli sottili e irregolari, ancora appena rosati, sul lato interno dei polsi. Rimasti nel recidere alla cieca una corda di canapa con un coltello.',null,{0:[154,434,-26,8],3:[1502,444,44,10]}]
 ];
 const shapes=[
-[0,'M271 145q2 1 4 0M306 196q9 2 17 1M154 361q-3 1-3 5t6 3M334 337q2 0 2 2t-2 2q-3 0-3-2t3-2M292 83l3 4M200 545q2 10 1 22M321 587l3 9 5-2M388 361l-1 7m4-6-2 8m5-7-2 8M216 684l-2 3 2 4-2 5M249 110l3-1M344 544l2 1m-4 8 2 1M305 85l7-1M274 134l2 1'],
-[1,'M621 212l6-1M620 342l2 1M616 88l4 4M644 382l8 3m-9 0 7 3m-8 0 7 3M699 549l3 1m-5 9 2 1M641 95l8-1M664 579l4 10 5-2M611 128l2 1'],
+[0,'M271 145q2 1 4 0M306 196q9 2 17 1M154 361q-3 1-3 5t6 3M334 337q2 0 2 2t-2 2q-3 0-3-2t3-2M292 83l3 4M200 545q2 10 1 22M321 587l3 9 5-2M388 361l-1 7m4-6-2 8m5-7-2 8M216 684l-2 3 2 4-2 5M249 110l3-1M344 544l2 1m-4 8 2 1M305 85l7-1M274 134l2 1M290 153l8-4M302 68l5-2M152 435l5-2'],
+[1,'M621 212l6-1M620 342l2 1M616 88l4 4M644 382l8 3m-9 0 7 3m-8 0 7 3M699 549l3 1m-5 9 2 1M641 95l8-1M664 579l4 10 5-2M611 128l2 1M647 148l10-4M639 77l5-2'],
 [2,'M1193 259l3 4-2 6 3 4-3 10m6-11 1 3'],
 [3,'M1483 379l5 2m-42-118 2 7-2 6 2 4M1486 552l2 16M1490 675l2 3-2 4 1 4m28-575 3 1m13 16 2 1']
 ];
