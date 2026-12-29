@@ -94,7 +94,7 @@ const styling={
   cutouts:true, src:SLV_SITE_ROOT+'assets/flaconi-scontornati.webp', size:[1536,1024],
   pics:[{crop:[172,18,530,994],label:'Suave · Cocoa Butter + Shea'},{crop:[817,18,530,994],label:'Garnier · Whole Blends Honey Treasures'}]
  },
- trucco:{"name": "Trucco", "desc": "Ombretto marrone caldo sfumato sulle palpebre, ciglia definite e labbra color rosa bruno.", "src": SLV_SITE_ROOT+"assets/detroit-capelli.webp?v=sierra", "size": [883, 883], "pics": [{"crop": [0, 0, 883, 883], "label": "Trucco completo"}, {"crop": [0, 0, 883, 883], "label": "Primo piano dell’occhio", "src": SLV_SITE_ROOT+"assets/detroit-occhio.webp?v=macro", "size": [883, 883]}]},
+ trucco:{"name": "Trucco", "desc": "Ombretto marrone caldo sfumato sulle palpebre, ciglia definite e labbra color rosa bruno.", "src": SLV_SITE_ROOT+"assets/detroit-capelli.webp?v=sierra", "size": [883, 883], "pics": [{"crop": [0, 0, 883, 883], "label": "Macro dell’occhio", "src": SLV_SITE_ROOT+"assets/detroit-occhio.webp?v=macro", "size": [883, 883]}, {"crop": [0, 0, 883, 883], "label": "Macro delle labbra", "src": SLV_SITE_ROOT+"assets/labbra-mattone.webp", "size": [883, 883]}]},
  manicure:{"name": "Manicure", "desc": "Unghie corte e arrotondate, con smalto lucido marrone cioccolato.", "src": SLV_SITE_ROOT+"assets/detroit-manicure.webp?v=studio", "size": [414, 507], "pics": [{"crop": [0, 0, 414, 507], "label": "Manicure"}, {"crop": [0, 0, 883, 883], "label": "Macro dello smalto", "src": SLV_SITE_ROOT+"assets/detroit-unghie.webp?v=macro", "size": [883, 883]}]}
 };
 function lookPhotos(d){
@@ -113,7 +113,7 @@ function stylingDetails(id,button){
 }
 function archive(){
  lastControl=byId('index');byId('category').textContent='Guardaroba';
- byId('detail').innerHTML=`<h2 id="detail-title">Archivio look</h2><a class="archive-link" href="${SLV_SITE_ROOT}look/biker-e-cargo/">Biker e cargo</a><a class="archive-link" href="${SLV_SITE_ROOT}look/biker-e-jogger/">Biker e jogger</a><a class="archive-link" href="${SLV_SITE_ROOT}look/carhartt-e-denim/">Carhartt e denim</a><a class="archive-link" href="${SLV_SITE_ROOT}look/detroit-e-denim-blu/">Sierra e denim blu</a><a class="archive-link" href="${SLV_SITE_ROOT}look/firebird-e-baby-tee/">Firebird e baby tee</a><a class="archive-link" href="${SLV_SITE_ROOT}look/firebird-e-tuta-grigia/">Firebird e tuta grigia</a><a class="archive-link" href="${SLV_SITE_ROOT}look/oxblood-clubbing/">Oxblood clubbing</a><a class="archive-link" href="${SLV_SITE_ROOT}look/racer-e-minigonna/">Racer e minigonna</a>`;
+ byId('detail').innerHTML=`<h2 id="detail-title">Archivio look</h2><a class="archive-link" href="${SLV_SITE_ROOT}look/biker-e-cargo/">Biker e cargo</a><a class="archive-link" href="${SLV_SITE_ROOT}look/biker-e-jogger/">Biker e jogger</a><a class="archive-link" href="${SLV_SITE_ROOT}look/carhartt-e-denim/">Carhartt e denim</a><a class="archive-link" href="${SLV_SITE_ROOT}look/detroit-e-denim-blu/">Sierra e denim blu</a><a class="archive-link" href="${SLV_SITE_ROOT}look/firebird-e-baby-tee/">Firebird e baby tee</a><a class="archive-link" href="${SLV_SITE_ROOT}look/firebird-e-cargo/">Firebird e cargo</a><a class="archive-link" href="${SLV_SITE_ROOT}look/firebird-e-tuta-grigia/">Firebird e tuta grigia</a><a class="archive-link" href="${SLV_SITE_ROOT}look/oxblood-clubbing/">Oxblood clubbing</a><a class="archive-link" href="${SLV_SITE_ROOT}look/racer-e-minigonna/">Racer e minigonna</a>`;
  if(!dialog.open)dialog.showModal();dialog.querySelector('.close').focus();
 }
 document.addEventListener('click',e=>{
