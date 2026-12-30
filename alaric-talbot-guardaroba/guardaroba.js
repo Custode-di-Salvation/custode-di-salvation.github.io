@@ -210,15 +210,15 @@ function draw(){
 function display(trigger,item){
  last=trigger;active=null;draw();detail.replaceChildren();
  const title=E('h2','',item?catalog[item].name:'Archivio look');title.id='detail-title';
- if(!item){q('#category').textContent='Guardaroba';detail.append(title);for(const [name,path] of [['Chesterfield e denim','chesterfield-e-denim'],['Barbour e chino','barbour-e-chino'],['Cappotto navy e chukka','cappotto-navy-e-chukka'],['Barbour e denim indaco','barbour-e-denim-indaco'],['Bomber e denim nero','bomber-e-denim-nero'],['Velluto e flanella','velluto-e-flanella'],['Cammello e blu notte','cammello-e-blu-notte'],['Suede e velluto muschio','suede-e-velluto-muschio'],['Spigato e flanella','spigato-e-flanella'],['Spigato grigio e bordeaux','spigato-grigio-e-bordeaux'],['Blu inchiostro e taupe','blu-inchiostro-e-taupe'],['Mogano e blu inchiostro','mogano-e-blu-inchiostro'],['Velluto blu notte e nero','velluto-blu-notte-e-nero'],['Verde bosco e seta argento','verde-bosco-e-seta-argento'],['Avorio pietra e antracite','avorio-pietra-e-antracite']]){const a=E('a','archive-link',name);a.href='${SLV_SITE_ROOT}look/'+path+'/';if(path===lookSlug)a.setAttribute('aria-current','page');detail.append(a)}}
+ if(!item){q('#category').textContent='Guardaroba';detail.append(title);for(const [name,path] of [['Chesterfield e denim','chesterfield-e-denim'],['Barbour e chino','barbour-e-chino'],['Cappotto navy e chukka','cappotto-navy-e-chukka'],['Barbour e denim indaco','barbour-e-denim-indaco'],['Bomber e denim nero','bomber-e-denim-nero'],['Velluto e flanella','velluto-e-flanella'],['Cammello e blu notte','cammello-e-blu-notte'],['Suede e velluto muschio','suede-e-velluto-muschio'],['Spigato e flanella','spigato-e-flanella'],['Spigato grigio e bordeaux','spigato-grigio-e-bordeaux'],['Blu inchiostro e taupe','blu-inchiostro-e-taupe'],['Mogano e blu inchiostro','mogano-e-blu-inchiostro'],['Velluto blu notte e nero','velluto-blu-notte-e-nero'],['Verde bosco e seta argento','verde-bosco-e-seta-argento'],['Avorio pietra e antracite','avorio-pietra-e-antracite']]){const a=E('a','archive-link',name);a.href=SLV_SITE_ROOT+'look/'+path+'/';if(path===lookSlug)a.setAttribute('aria-current','page');detail.append(a)}}
  else{
   const c=catalog[item],wrap=E('div','detail-grid'),img=E('img'),copy=E('div');
   q('#category').textContent=c.type;
-  img.src='${SLV_SITE_ROOT}assets/'+item+'.webp'+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
+  img.src=SLV_SITE_ROOT+'assets/'+item+'.webp'+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
   copy.append(title,E('p','model',c.model),E('p','desc',c.desc));if(c.photos){
    wrap.classList.add('pouch-detail');
    const photos=E('div','pouch-photos');
-   for(const [key,alt] of c.photos){const photo=E('img');photo.src='${SLV_SITE_ROOT}assets/'+key+'.webp';photo.alt=alt;photos.append(photo)}
+   for(const [key,alt] of c.photos){const photo=E('img');photo.src=SLV_SITE_ROOT+'assets/'+key+'.webp';photo.alt=alt;photos.append(photo)}
    wrap.append(copy,photos)
   }else wrap.append(img,copy);
   detail.append(wrap)
