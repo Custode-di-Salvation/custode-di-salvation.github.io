@@ -130,27 +130,20 @@ if(fifteenthLook){
  catalog.watch.point=[[.679,.501],[.554,.347]];
 }
 const nye=lookSlug==='ivory-dinner-jacket';
-const eveningPics=['1.webp','2.webp'].map(file=>SLV_SITE_ROOT+'look/ivory-dinner-jacket/'+file);
+const eveningPics=['1.webp','2.webp','3.webp'].map(file=>SLV_SITE_ROOT+'look/ivory-dinner-jacket/'+file);
 if(nye){
- catalog.ring.point=[[.65,.56],[.65,.56]];
- for(const [id,name,model,desc,point,crop] of [
- ['indy','Giacca avorio','William Hunt','The Indy. Monopetto in lana avorio con un solo bottone rivestito e ampi revers a lancia nello stesso tessuto.',[[.39,.31],null],[0,570,620,470]],
- ['marcella','Camicia Marcella','Turnbull & Asser','Cotone bianco con sparato in piqué, bottoni in madreperla e polsini doppi.',[[.47,.27],[.45,.32]],[1,615,625,430]],
- ['tayton','Pantaloni Tayton','Ede & Ravenscroft','Lana nera a vita alta con pinces, regolatori laterali e una banda di gros-grain lungo la cucitura esterna.',[[.4,.65],[.42,.48]],[1,615,980,425]],
- ['alexny','Oxford Alex','Crockett & Jones','Scarpe stringate in vernice nera con tomaia ricavata da un unico pezzo di pelle.',[[.37,.93],[.37,.93]],[0,490,1870,345]],
- ['bowtie','Papillon','Ede & Ravenscroft','Seta barathea nera, annodata a mano a farfalla.',[[.49,.21],[.49,.21]],[0,616,430,165]],
- ['silkny','Pochette','Seta avorio','Fazzoletto in seta ripiegato morbidamente nel taschino della giacca.',[[.58,.27],null],[0,742,561,155]],
- ['linksny','Gemelli','Argento e madreperla','Gemelli in argento con inserto di madreperla sui polsini doppi della camicia.',[null,[.683,.506]],[1,860,1025,115]]
- ]) catalog[id]={name,model,desc,point,crop,type:['bowtie','silkny','linksny'].includes(id)?'Accessori':'Capi e strati'};
+ catalog.ring.point=[[.65,.56],[.65,.56],[.65,.56]];
+ for(const [id,name,model,desc,point] of [
+ ['indy','Giacca avorio','William Hunt','The Indy. Monopetto in lana avorio con un solo bottone rivestito e ampi revers a lancia nello stesso tessuto.',[[.39,.31],null]],
+ ['marcella','Camicia Marcella','Turnbull & Asser','Cotone bianco con sparato in piqué, bottoni in madreperla e polsini doppi.',[[.47,.27],[.45,.32]]],
+ ['tayton','Pantaloni Tayton','Ede & Ravenscroft','Lana nera a vita alta con pinces, regolatori laterali e una banda di gros-grain lungo la cucitura esterna.',[[.4,.65],[.42,.48]]],
+ ['alexny','Oxford Alex','Crockett & Jones','Scarpe stringate in vernice nera con tomaia ricavata da un unico pezzo di pelle.',[[.37,.93],[.37,.93]]],
+ ['bowtie','Papillon','Ede & Ravenscroft','Seta barathea nera, annodata a mano a farfalla.',[[.49,.21],[.49,.21]]],
+ ['silkny','Pochette','Seta avorio','Fazzoletto in seta ripiegato morbidamente nel taschino della giacca.',[[.58,.27],null]],
+ ['linksny','Gemelli','Argento e madreperla','Gemelli in argento con inserto di madreperla sui polsini doppi della camicia.',[null,[.683,.506]]]
+ ]) catalog[id]={name,model,desc,point:[...point,id==='marcella'?[.46,.34]:point[0]],type:['bowtie','silkny','linksny'].includes(id)?'Accessori':'Capi e strati'};
 }
-function eveningImage(img,[i,x,y,w]){
- img.src=eveningPics[i];
- const box=E('span','');
- Object.assign(box.style,{display:'block',width:'100%',aspectRatio:'1',overflow:'hidden',position:'relative',background:'url("'+img.src+'") '+(100*(x-w/2)/(1280-w))+'% '+(100*(y-w/2)/(2048-w))+'% / '+(128000/w)+'% auto no-repeat'});
- box.setAttribute('role','img');box.setAttribute('aria-label',img.alt);
- return box;
-}
-const shots=nye?eveningPics.map((src,i)=>({src,alt:i?'Alaric in camicia Marcella e papillon nero':'Alaric in smoking avorio per Capodanno'})):fifteenthLook?[
+const shots=nye?eveningPics.map((src,i)=>({src,alt:i===2?'Alaric con la giacca avorio sbottonata':i?'Alaric in camicia Marcella e papillon nero':'Alaric in smoking avorio per Capodanno'})):fifteenthLook?[
  {src:SLV_SITE_ROOT+'assets/con-giacca-avorio.webp?v=volto-alaric-dic19',alt:'Alaric con giacca avorio pietra, camicia nera, pantaloni antracite e Derby espresso'},
  {src:SLV_SITE_ROOT+'assets/senza-giacca-avorio.webp?v=volto-alaric-dic19',alt:'Alaric senza giacca, con camicia nera, pantaloni antracite e Derby espresso'}
 ]:fourteenthLook?[
@@ -205,7 +198,7 @@ let view=0,active=null,last=null;
 function E(tag,cls,label){const el=document.createElement(tag);if(cls)el.className=cls;if(label)el.textContent=label;return el}
 function makePin(id){
  const g=catalog[id],b=E('button','pin');b.type='button';b.dataset.item=id;
- const thumb=E('span','thumb'),im=E('img');im.src=g.crop?eveningPics[g.crop[0]]:id==='pouch'?SLV_SITE_ROOT+'assets/pouch-thumb.webp':SLV_SITE_ROOT+'assets/'+id+'.webp'+(id==='ring'?'?v=stemma-talbot':'');im.alt='';thumb.append(g.crop?eveningImage(im,g.crop):im);
+ const thumb=E('span','thumb'),im=E('img');im.src=id==='pouch'?SLV_SITE_ROOT+'assets/pouch-thumb.webp':SLV_SITE_ROOT+'assets/'+id+'.webp'+(id==='ring'?'?v=stemma-talbot':'');im.alt='';thumb.append(im);
  b.title=[pinNames[id]||g.name,labels[id]||g.model].join(' · ');
  b.append(thumb,E('span','label',pinNames[id]||g.name),E('span','caption',labels[id]||g.model));
  b.addEventListener('pointerenter',()=>selectLine(id)); b.addEventListener('pointerleave',()=>selectLine(document.activeElement===b?id:null));
@@ -235,13 +228,13 @@ function display(trigger,item){
  else{
   const c=catalog[item],wrap=E('div','detail-grid'),img=E('img'),copy=E('div');
   q('#category').textContent=c.type;
-  img.src=c.crop?eveningPics[c.crop[0]]:SLV_SITE_ROOT+'assets/'+item+'.webp'+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
+  img.src=SLV_SITE_ROOT+'assets/'+item+'.webp'+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
   copy.append(title,E('p','model',c.model),E('p','desc',c.desc));if(c.photos){
    wrap.classList.add('pouch-detail');
    const photos=E('div','pouch-photos');
    for(const [key,alt] of c.photos){const photo=E('img');photo.src=SLV_SITE_ROOT+'assets/'+key+'.webp';photo.alt=alt;photos.append(photo)}
    wrap.append(copy,photos)
-  }else wrap.append(c.crop?eveningImage(img,c.crop):img,copy);
+  }else wrap.append(img,copy);
   detail.append(wrap)
  }
  if(!dialog.open)dialog.showModal();q('.close',dialog).focus();
