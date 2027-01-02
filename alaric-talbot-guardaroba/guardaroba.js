@@ -135,8 +135,8 @@ if(nye){
  catalog.ring.point=[[.65,.56],[.65,.56]];
  catalog.watch.point=[[.635,.499],[.638,.500]];
  for(const [id,name,model,desc,point] of [
- ['indy','Giacca doppiopetto avorio','Dinner jacket · 6×2','Giacca da sera doppiopetto avorio con ampi revers a lancia, sei bottoni tono su tono e tasche a filetto. Filamenti sottilissimi d’oro sono intrecciati nella trama: quasi invisibili in luce diffusa, affiorano in riflessi champagne molto discreti quando la luce incide obliquamente sul tessuto.',[[.39,.31],[.39,.31]]],
- ['marcella','Camicia Marcella','Turnbull & Asser','Cotone bianco con sparato in piqué, bottoni in madreperla e polsini doppi.',[[.47,.27],[.47,.27]]],
+ ['indy','Giacca doppiopetto avorio','Henry Poole & Co. · Bespoke','Dinner jacket commissionata su misura a Henry Poole & Co., 15 Savile Row. Lana merino Super 150’s color avorio caldo, tessuta su commissione da Scabal secondo la tecnica Treasure Box: sottilissimi filamenti d’oro a 24 carati, intrecciati nella trama in micro-righe, affiorano in riflessi discreti quando la luce incide obliquamente sul tessuto. Doppiopetto 6×2, ampi revers a lancia nello stesso tessuto, bottoni in madreperla naturale tono su tono, tasche a doppio filetto e taschino a barchetta. Costruzione intelata, rifiniture a mano e fodera di seta champagne.',[[.39,.31],[.39,.31]]],
+ ['marcella','Camicia da sera','Turnbull & Asser · Bespoke','Camicia su misura in popeline finissimo di cotone, bianco caldo tendente all’ecru, più chiaro della giacca. Davanti liscio, senza sparato né plissé, colletto semiaperto adatto al papillon, abbottonatura francese con piccoli bottoni in madreperla naturale avorio e polsini doppi per gemelli.',[[.47,.27],[.47,.27]]],
  ['tayton','Pantaloni Tayton','Ede & Ravenscroft','Lana nera a vita alta con pinces, regolatori laterali e una banda di gros-grain lungo la cucitura esterna.',[[.4,.65],[.4,.65]]],
  ['alexny','Oxford Alex','Crockett & Jones','Scarpe stringate in vernice nera con tomaia ricavata da un unico pezzo di pelle.',[[.37,.93],[.37,.93]]],
  ['bowtie','Papillon','Ede & Ravenscroft','Seta barathea nera, annodata a mano a farfalla.',[[.49,.21],[.49,.21]]],
@@ -233,7 +233,7 @@ function display(trigger,item){
   copy.append(title,E('p','model',c.model),E('p','desc',c.desc));if(item==='indy'){
    wrap.classList.add('pouch-detail');
    const photos=E('div','pouch-photos');photos.style.gridTemplateColumns='1fr 1fr';
-   for(const [file,caption] of [['indy-doppiopetto-20270102.png','La giacca'],['indy-trama-oro-20270102.png','Dettaglio della trama e dei riflessi oro']]){
+   for(const [file,caption] of [['indy-doppiopetto-20270102.png','La giacca'],['indy-trama-oro-scabal-20270102.png','Dettaglio della trama e dei riflessi oro']]){
     const link=E('a');link.href=SLV_SITE_ROOT+'assets/'+file;link.target='_blank';link.rel='noopener noreferrer';link.style.display='block';link.style.textDecoration='none';link.style.color='inherit';
     const photo=E('img');photo.src=link.href;photo.alt=caption;photo.style.aspectRatio='1';photo.style.height='auto';
     const label=E('span','model',caption);label.style.display='block';label.style.fontSize='12px';label.style.margin='6px 0 0';
