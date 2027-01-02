@@ -229,10 +229,10 @@ function display(trigger,item){
  else{
   const c=catalog[item],wrap=E('div','detail-grid'),img=E('img'),copy=E('div');
   img.src=SLV_SITE_ROOT+'assets/'+(item==='indy'?'indy-doppiopetto-20270102.png':item==='silkny'?'rampley-rubens-20270102.jpg':item==='marcella'?'camicia-bespoke-20270102.png':item==='tayton'?'pantaloni-bespoke-20270102.png':item==='alexny'?'john-lobb-oxford-bespoke-20270102.png':item==='bowtie'?'papillon-barath-ecru-20270102.png':item==='linksny'?'deakin-francis-gemelli-20270102.png':(nye&&item==='hair')?'hair-ivory-dinner-20270102.png':(nye&&item==='beard')?'beard-ivory-dinner-20270102.png':item+'.webp')+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
-  copy.append(E('p','model',c.model),E('p','desc',c.desc));if(item==='indy'||item==='tayton'){
+  copy.append(E('p','model',c.model),E('p','desc',c.desc));if(item==='indy'||item==='tayton'||item==='silkny'){
    wrap.classList.add('pouch-detail');
    const photos=E('div','pouch-photos');photos.style.gridTemplateColumns='1fr 1fr';
-   for(const [file,caption] of (item==='indy'?[['indy-doppiopetto-20270102.png','La giacca'],['indy-trama-oro-scabal-20270102.png','Dettaglio della trama e dei riflessi oro']]:[['pantaloni-bespoke-20270102.png','I pantaloni'],['pantaloni-grosgrain-oro-20270102.png','Dettaglio della banda di gros-grain e del filo d’oro']])){
+   for(const [file,caption] of (item==='indy'?[['indy-doppiopetto-20270102.png','La giacca'],['indy-trama-oro-scabal-20270102.png','Dettaglio della trama e dei riflessi oro']]:item==='silkny'?[['rampley-rubens-20270102.jpg','La stampa integrale'],['rampley-rubens-taschino-20270102.png','La pochette ripiegata nel taschino']]:[['pantaloni-bespoke-20270102.png','I pantaloni'],['pantaloni-grosgrain-oro-20270102.png','Dettaglio della banda di gros-grain e del filo d’oro']])){
     const link=E('a');link.href=SLV_SITE_ROOT+'assets/'+file;link.target='_blank';link.rel='noopener noreferrer';link.style.display='block';link.style.textDecoration='none';link.style.color='inherit';
     const photo=E('img');photo.src=link.href;photo.alt=caption;photo.style.aspectRatio='1';photo.style.height='auto';
     const label=E('span','model',caption);label.style.display='block';label.style.fontSize='12px';label.style.margin='6px 0 0';
