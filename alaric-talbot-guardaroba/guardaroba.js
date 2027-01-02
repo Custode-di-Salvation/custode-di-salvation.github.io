@@ -130,21 +130,21 @@ if(fifteenthLook){
  catalog.watch.point=[[.679,.501],[.554,.347]];
 }
 const nye=lookSlug==='ivory-dinner-jacket';
-const eveningPics=['giacca-aperta-20270102.jpg','giacca-chiusa-20270102.jpg','2.webp'].map(file=>SLV_SITE_ROOT+'look/ivory-dinner-jacket/'+file);
+const eveningPics=['giacca-aperta-oro.jpg','giacca-chiusa-oro.jpg'].map(file=>SLV_SITE_ROOT+'look/ivory-dinner-jacket/'+file);
 if(nye){
- catalog.ring.point=[[.65,.56],[.65,.56],[.65,.56]];
- catalog.watch.point=[[.635,.490],[.638,.500],[.69,.506]];
+ catalog.ring.point=[[.65,.56],[.65,.56]];
+ catalog.watch.point=[[.635,.499],[.638,.500]];
  for(const [id,name,model,desc,point] of [
- ['indy','Giacca doppiopetto avorio','Dinner jacket · 6×2','Giacca da sera doppiopetto avorio, tessuto dalla trama discreta, ampi revers a lancia nello stesso tessuto, sei bottoni tono su tono e tasche a filetto.',[[.39,.31],[.39,.31],null]],
- ['marcella','Camicia Marcella','Turnbull & Asser','Cotone bianco con sparato in piqué, bottoni in madreperla e polsini doppi.',[[.47,.27],[.47,.27],[.45,.32]]],
- ['tayton','Pantaloni Tayton','Ede & Ravenscroft','Lana nera a vita alta con pinces, regolatori laterali e una banda di gros-grain lungo la cucitura esterna.',[[.4,.65],[.4,.65],[.42,.48]]],
- ['alexny','Oxford Alex','Crockett & Jones','Scarpe stringate in vernice nera con tomaia ricavata da un unico pezzo di pelle.',[[.37,.93],[.37,.93],[.37,.93]]],
- ['bowtie','Papillon','Ede & Ravenscroft','Seta barathea nera, annodata a mano a farfalla.',[[.49,.21],[.49,.21],[.49,.21]]],
- ['silkny','Pochette','Seta avorio','Fazzoletto in seta ripiegato morbidamente nel taschino della giacca.',[[.58,.27],[.58,.27],null]],
- ['linksny','Gemelli','Argento e madreperla','Gemelli in argento con inserto di madreperla sui polsini doppi della camicia.',[null,null,[.683,.506]]]
+ ['indy','Giacca doppiopetto avorio','Dinner jacket · 6×2','Giacca da sera doppiopetto avorio con ampi revers a lancia, sei bottoni tono su tono e tasche a filetto. Filamenti sottilissimi d’oro sono intrecciati nella trama: quasi invisibili in luce diffusa, affiorano in riflessi champagne molto discreti quando la luce incide obliquamente sul tessuto.',[[.39,.31],[.39,.31]]],
+ ['marcella','Camicia Marcella','Turnbull & Asser','Cotone bianco con sparato in piqué, bottoni in madreperla e polsini doppi.',[[.47,.27],[.47,.27]]],
+ ['tayton','Pantaloni Tayton','Ede & Ravenscroft','Lana nera a vita alta con pinces, regolatori laterali e una banda di gros-grain lungo la cucitura esterna.',[[.4,.65],[.4,.65]]],
+ ['alexny','Oxford Alex','Crockett & Jones','Scarpe stringate in vernice nera con tomaia ricavata da un unico pezzo di pelle.',[[.37,.93],[.37,.93]]],
+ ['bowtie','Papillon','Ede & Ravenscroft','Seta barathea nera, annodata a mano a farfalla.',[[.49,.21],[.49,.21]]],
+ ['silkny','Pochette','Seta fantasia','Fazzoletto in seta bordeaux e testa di moro, con minuti motivi nei toni dell’oro antico, ripiegato morbidamente nel taschino.',[[.58,.27],[.58,.27]]],
+ ['linksny','Gemelli','Argento e madreperla','Gemelli in argento con inserto di madreperla sui polsini doppi della camicia.',[null,null]]
  ]) catalog[id]={name,model,desc,point,type:['bowtie','silkny','linksny'].includes(id)?'Accessori':'Capi e strati'};
 }
-const shots=nye?eveningPics.map((src,i)=>({src,alt:i===2?'Alaric in camicia Marcella e papillon nero':i===1?'Alaric con la giacca avorio chiusa':'Alaric con la giacca avorio aperta'})):fifteenthLook?[
+const shots=nye?eveningPics.map((src,i)=>({src,alt:i?'Alaric con la giacca avorio chiusa':'Alaric con la giacca avorio aperta'})):fifteenthLook?[
  {src:SLV_SITE_ROOT+'assets/con-giacca-avorio.webp?v=volto-alaric-dic19',alt:'Alaric con giacca avorio pietra, camicia nera, pantaloni antracite e Derby espresso'},
  {src:SLV_SITE_ROOT+'assets/senza-giacca-avorio.webp?v=volto-alaric-dic19',alt:'Alaric senza giacca, con camicia nera, pantaloni antracite e Derby espresso'}
 ]:fourteenthLook?[
@@ -199,7 +199,7 @@ let view=0,active=null,last=null;
 function E(tag,cls,label){const el=document.createElement(tag);if(cls)el.className=cls;if(label)el.textContent=label;return el}
 function makePin(id){
  const g=catalog[id],b=E('button','pin');b.type='button';b.dataset.item=id;
- const thumb=E('span','thumb'),im=E('img');im.src=id==='pouch'?SLV_SITE_ROOT+'assets/pouch-thumb.webp':SLV_SITE_ROOT+'assets/'+(id==='indy'?'indy-doppiopetto-20270102.png':id+'.webp')+(id==='ring'?'?v=stemma-talbot':'');im.alt='';thumb.append(im);
+ const thumb=E('span','thumb'),im=E('img');im.src=id==='pouch'?SLV_SITE_ROOT+'assets/pouch-thumb.webp':SLV_SITE_ROOT+'assets/'+(id==='indy'?'indy-doppiopetto-20270102.png':id==='silkny'?'pochette-bordeaux-20270102.png':id+'.webp')+(id==='ring'?'?v=stemma-talbot':'');im.alt='';thumb.append(im);
  b.title=[pinNames[id]||g.name,labels[id]||g.model].join(' · ');
  b.append(thumb,E('span','label',pinNames[id]||g.name),E('span','caption',labels[id]||g.model));
  b.addEventListener('pointerenter',()=>selectLine(id)); b.addEventListener('pointerleave',()=>selectLine(document.activeElement===b?id:null));
@@ -229,8 +229,18 @@ function display(trigger,item){
  else{
   const c=catalog[item],wrap=E('div','detail-grid'),img=E('img'),copy=E('div');
   q('#category').textContent=c.type;
-  img.src=SLV_SITE_ROOT+'assets/'+(item==='indy'?'indy-doppiopetto-20270102.png':item+'.webp')+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
-  copy.append(title,E('p','model',c.model),E('p','desc',c.desc));if(c.photos){
+  img.src=SLV_SITE_ROOT+'assets/'+(item==='indy'?'indy-doppiopetto-20270102.png':item==='silkny'?'pochette-bordeaux-20270102.png':item+'.webp')+(item==='ring'?'?v=stemma-talbot':'');img.alt=c.name;
+  copy.append(title,E('p','model',c.model),E('p','desc',c.desc));if(item==='indy'){
+   wrap.classList.add('pouch-detail');
+   const photos=E('div','pouch-photos');photos.style.gridTemplateColumns='1fr 1fr';
+   for(const [file,caption] of [['indy-doppiopetto-20270102.png','La giacca'],['indy-trama-oro-20270102.png','Dettaglio della trama e dei riflessi oro']]){
+    const link=E('a');link.href=SLV_SITE_ROOT+'assets/'+file;link.target='_blank';link.rel='noopener noreferrer';link.style.display='block';link.style.textDecoration='none';link.style.color='inherit';
+    const photo=E('img');photo.src=link.href;photo.alt=caption;photo.style.aspectRatio='1';photo.style.height='auto';
+    const label=E('span','model',caption);label.style.display='block';label.style.fontSize='12px';label.style.margin='6px 0 0';
+    link.append(photo,label);photos.append(link)
+   }
+   wrap.append(copy,photos)
+  }else if(c.photos){
    wrap.classList.add('pouch-detail');
    const photos=E('div','pouch-photos');
    for(const [key,alt] of c.photos){const photo=E('img');photo.src=SLV_SITE_ROOT+'assets/'+key+'.webp';photo.alt=alt;photos.append(photo)}
