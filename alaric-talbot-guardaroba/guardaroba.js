@@ -130,9 +130,10 @@ if(fifteenthLook){
  catalog.watch.point=[[.679,.501],[.554,.347]];
 }
 const nye=lookSlug==='ivory-dinner-jacket';
-const eveningPics=['1.webp','2.webp','3.webp'].map(file=>SLV_SITE_ROOT+'look/ivory-dinner-jacket/'+file);
+const eveningPics=['giacca-aperta-20270102.jpg','2.webp'].map(file=>SLV_SITE_ROOT+'look/ivory-dinner-jacket/'+file);
 if(nye){
- catalog.ring.point=[[.65,.56],[.65,.56],[.65,.56]];
+ catalog.ring.point=[[.65,.56],[.65,.56]];
+ catalog.watch.point=[[.635,.490],[.69,.506]];
  for(const [id,name,model,desc,point] of [
  ['indy','Giacca avorio','William Hunt','The Indy. Monopetto in lana avorio con un solo bottone rivestito e ampi revers a lancia nello stesso tessuto.',[[.39,.31],null]],
  ['marcella','Camicia Marcella','Turnbull & Asser','Cotone bianco con sparato in piqué, bottoni in madreperla e polsini doppi.',[[.47,.27],[.45,.32]]],
@@ -141,9 +142,9 @@ if(nye){
  ['bowtie','Papillon','Ede & Ravenscroft','Seta barathea nera, annodata a mano a farfalla.',[[.49,.21],[.49,.21]]],
  ['silkny','Pochette','Seta avorio','Fazzoletto in seta ripiegato morbidamente nel taschino della giacca.',[[.58,.27],null]],
  ['linksny','Gemelli','Argento e madreperla','Gemelli in argento con inserto di madreperla sui polsini doppi della camicia.',[null,[.683,.506]]]
- ]) catalog[id]={name,model,desc,point:[...point,id==='marcella'?[.46,.34]:point[0]],type:['bowtie','silkny','linksny'].includes(id)?'Accessori':'Capi e strati'};
+ ]) catalog[id]={name,model,desc,point,type:['bowtie','silkny','linksny'].includes(id)?'Accessori':'Capi e strati'};
 }
-const shots=nye?eveningPics.map((src,i)=>({src,alt:i===2?'Alaric con la giacca avorio sbottonata':i?'Alaric in camicia Marcella e papillon nero':'Alaric in smoking avorio per Capodanno'})):fifteenthLook?[
+const shots=nye?eveningPics.map((src,i)=>({src,alt:i?'Alaric in camicia Marcella e papillon nero':'Alaric con la giacca avorio aperta'})):fifteenthLook?[
  {src:SLV_SITE_ROOT+'assets/con-giacca-avorio.webp?v=volto-alaric-dic19',alt:'Alaric con giacca avorio pietra, camicia nera, pantaloni antracite e Derby espresso'},
  {src:SLV_SITE_ROOT+'assets/senza-giacca-avorio.webp?v=volto-alaric-dic19',alt:'Alaric senza giacca, con camicia nera, pantaloni antracite e Derby espresso'}
 ]:fourteenthLook?[
@@ -189,7 +190,7 @@ const shots=nye?eveningPics.map((src,i)=>({src,alt:i===2?'Alaric con la giacca a
  {src:SLV_SITE_ROOT+'assets/con-cappotto.webp?v=volto-alaric-dic19',alt:'Alaric con Chesterfield color carbone, sciarpa grigia, girocollo navy, jeans neri e Chelsea'},
  {src:SLV_SITE_ROOT+'assets/senza-cappotto.webp?v=volto-alaric-dic19',alt:'Alaric senza cappotto e sciarpa, con girocollo navy, jeans neri e Chelsea'}
 ];
-const left=nye?['indy','marcella','tayton','alexny']:fifteenthLook?['ivoryjacket','sergeshirt','rota','espressoderby']:fourteenthLook?['forestjacket','silversilk','foresttrousers','cavendish']:thirteenthLook?['shelton','sergeshirt','husbands','hallam']:twelfthLook?['mahogany','navychelseashirt','rotagrey','espressochelsea']:eleventhLook?['inkcoat','claret','rotataupe','espressochelsea']:tenthLook?['greyherringbone','burgundylundy','incotex','northcote']:ninthLook?['dunhill','navysmedley','james','brownchelsea']:eighthLook?['suedebomber','sergio','moss','newmarket']:seventhLook?['camel','windsor','rota','islay']:sixthLook?['velvet','polo','flannel','conistonleather']:fifthLook?['bomber','tee','apcblack','crown']:fourthLook?['barbour','charcoal','whitetee','indigo','coniston']:thirdLook?['navycoat','charcoal','tee','jeans','chukka']:secondLook?['barbour','howlin','chino','stow','navyscarf']:['coat','knit','tee','jeans','boots','scarf'],right=nye?['bowtie','silkny','linksny','ring']:twelfthLook?['ring','watch','anderson','pouch']:fifthLook?['ring','watch','anderson','agv','pouch']:['ring','watch','pouch'];
+const left=nye?['indy','marcella','tayton','alexny']:fifteenthLook?['ivoryjacket','sergeshirt','rota','espressoderby']:fourteenthLook?['forestjacket','silversilk','foresttrousers','cavendish']:thirteenthLook?['shelton','sergeshirt','husbands','hallam']:twelfthLook?['mahogany','navychelseashirt','rotagrey','espressochelsea']:eleventhLook?['inkcoat','claret','rotataupe','espressochelsea']:tenthLook?['greyherringbone','burgundylundy','incotex','northcote']:ninthLook?['dunhill','navysmedley','james','brownchelsea']:eighthLook?['suedebomber','sergio','moss','newmarket']:seventhLook?['camel','windsor','rota','islay']:sixthLook?['velvet','polo','flannel','conistonleather']:fifthLook?['bomber','tee','apcblack','crown']:fourthLook?['barbour','charcoal','whitetee','indigo','coniston']:thirdLook?['navycoat','charcoal','tee','jeans','chukka']:secondLook?['barbour','howlin','chino','stow','navyscarf']:['coat','knit','tee','jeans','boots','scarf'],right=nye?['bowtie','silkny','linksny','ring','watch']:twelfthLook?['ring','watch','anderson','pouch']:fifthLook?['ring','watch','anderson','agv','pouch']:['ring','watch','pouch'];
 const refreshedFigureAnchors={"con-cappotto.webp":{"coat":[0.375,0.29],"scarf":[0.525,0.29],"tee":[0.486,0.198],"jeans":[0.506,0.779]},"senza-cappotto.webp":{"ring":[0.67,0.548],"watch":[0.666,0.494]},"senza-bomber.webp":{"ring":[0.67,0.533],"watch":[0.708,0.487],"anderson":[0.528,0.443],"apcblack":[0.44,0.69]},"senza-blazer-velluto.webp":{"ring":[0.681,0.552],"watch":[0.705,0.495]},"senza-bomber-suede.webp":{"ring":[0.66,0.55],"watch":[0.673,0.496]},"con-cappotto-spigato.webp":{"james":[0.508,0.721]},"con-cappotto-grigio.webp":{"incotex":[0.513,0.67]},"con-cappotto-inchiostro.webp":{"rotataupe":[0.465,0.64]},"con-cappotto-mogano.webp":{"rotagrey":[0.492,0.679]},"senza-giacca-avorio.webp":{"ring":[0.484,0.378],"watch":[0.548,0.351]}};
 const pinNames={ivoryjacket:'Giacca',foresttrousers:'Pantaloni',cavendish:'Mocassini',incotex:'Pantaloni',northcote:'Northcote',james:'Pantaloni',suedebomber:'Bomber',newmarket:'Chelsea',velvet:'Blazer',flannel:'Flanella',scarf:'Sciarpa',navyscarf:'Sciarpa',barbour:'Giacca',howlin:'Maglione',stow:'Stivaletti Stow'};
 const labels={silversilk:'Turnbull & Asser',forestjacket:'Edward Sexton',cavendish:'Cavendish',sergeshirt:'Tom Ford',navychelseashirt:'Turnbull & Asser',greyherringbone:'Drake’s',moss:'Corduroy Sport',camel:'Edward Sexton',windsor:'Turnbull & Asser',rota:'Flanella antracite',velvet:'Drake’s',flannel:'Drake’s',polo:'Zegna',ring:'Stemma di famiglia',watch:'104 St Sa I',tee:'Sunspel',apcblack:'A.P.C.',agv:'AGV K6 S',whitetee:'Sunspel',indigo:'A.P.C.',jeans:'AGOLDE',barbour:'Classic Bedale',howlin:'Howlin’'};
